@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Sign Language Learning</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0v4LLanw2qksYuRlEzO+tcaEPQogQ0KaoGN26/zrn20ImR1DfuLWnOo7aBA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+    <!-- Mobile Menu Toggle -->
+    <button class="menu-toggle" id="menuToggle">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+        <div class="logo-container">
+            <div class="logo-box">
+                <img src="image/Seventh-day Adventist Church - Wikipedia.jpeg" alt="Adventist Church Logo" onerror="this.onerror=null; this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTEyIDJMNCA3bDguNSA1TDIxIDdsLTktNXptNi41IDkuNUwxMiAxNkwyLjUgMTFMMi41IDExTDEyIDZsNi41IDIuNXY1eiIgZmlsbD0iIzAwN2JmZiIvPjwvc3ZnPg=='; this.style.backgroundColor='#f0f0f0'; this.style.padding='10px'; this.style.borderRadius='8px';">
+            </div>
+            <h3>Admin Panel</h3>
+        </div>
+
+        <div class="user-info">
+            <p>Welcome, <span id="adminName">Admin</span></p>
+            <button class="btn btn-danger" id="logoutBtn" style="margin-top: 10px; width: 100%;">
+                <i class="fas fa-sign-out-alt"></i> Logout
+            </button>
+        </div>
+
+        <ul class="nav-menu">
+            <li class="active" data-section="dashboard">
+                <i class="fas fa-tachometer-alt"></i> Dashboard
+            </li>
+            <li data-section="lessons">
+                <i class="fas fa-book"></i> Manage Lessons
+            </li>
+            <li data-section="practice">
+                <i class="fas fa-hands"></i> Practice Materials
+            </li>
+            <li data-section="dictionary">
+                <i class="fas fa-book-open"></i> Dictionary
+            </li>
+            <li data-section="timetable">
+                <i class="fas fa-calendar-alt"></i> Timetable
+            </li>
+            <li data-section="resources">
+                <i class="fas fa-folder-open"></i> Resources
+            </li>
+            <li data-section="mentors">
+                <i class="fas fa-users"></i> Mentors
+            </li>
+            <li data-section="wordOfDay">
+                <i class="fas fa-calendar-day"></i> Word of the Day
+            </li>
+            <li data-section="users">
+                <i class="fas fa-user-cog"></i> User Management
+            </li>
+        </ul>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <div class="header">
+            <h1 id="pageTitle">Admin Dashboard</h1>
+            <div class="user-actions">
+                <span id="currentDate"></span>
+            </div>
+        </div>
+
+        <!-- Dashboard Content -->
+        <div id="dashboardContent" class="dashboard-content active">
+            <div class="cards">
+                <div class="card">
+                    <h3>Total Users</h3>
+                    <div class="number" id="totalUsers">0</div>
+                </div>
+                <div class="card">
+                    <h3>Active Lessons</h3>
+                    <div class="number" id="activeLessons">0</div>
+                </div>
+                <div class="card">
+                    <h3>Mentors</h3>
+                    <div class="number" id="totalMentors">0</div>
+                </div>
+                <div class="card">
+                    <h3>Resources</h3>
+                    <div class="number" id="totalResources">0</div>
+                </div>
+            </div>
+
+            <div class="recent-activity">
+                <h2>Recent Activity</h2>
+                <div class="table-responsive">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Date</th>
+                                <th>Activity</th>
+                                <th>User</th>
+                                <th>Details</th>
+                            </tr>
+                        </thead>
+                        <tbody id="activityTable">
+                            <!-- Activity logs will be inserted here -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- Other sections will be dynamically loaded here -->
+        <div id="dynamicContent"></div>
+    </div>
+
+    <script src="js/admin.js"></script>
+</body>
+</html>

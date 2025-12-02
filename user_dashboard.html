@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard - Sign Language Learning</title>
+    
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="assets/favicon.ico" type="image/x-icon">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/user_dashboard.css">
+    
+    <!-- Custom JavaScript -->
+    <script src="js/user_dashboard.js" defer></script>
+</head>
+<body>
+    <!-- Sliding Text Banner -->
+    <div class="sliding-banner">
+        <div class="sliding-text">Possibility Ministry • Possibility Ministry • Possibility Ministry • Possibility Ministry •</div>
+    </div>
+    
+    <!-- Mobile Menu Toggle -->
+    <button class="menu-toggle">
+        <i data-feather="menu"></i>
+    </button>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="logo-container">
+            <div class="logo-box">
+                <img src="image/Seventh-day Adventist Church - Wikipedia.jpeg" alt="Sign Language Learning Logo" onerror="this.onerror=null; this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTEyIDJMNCA3bDguNSA1TDIxIDdsLTktNXptNi41IDkuNUwxMiAxNkwyLjUgMTFMMi41IDExTDEyIDZsNi41IDIuNXY1eiIgZmlsbD0iIzAwN2JmZiIvPjwvc3ZnPg=='; this.style.backgroundColor='#f0f0f0'; this.style.padding='10px'; this.style.borderRadius='8px';">
+            </div>
+            <h3>Sign Language Learning</h3>
+        </div>
+
+        <div class="user-info">
+            <div class="user-avatar">
+                <img src="assets/default-avatar.png" alt="User" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiM2Yzc2ODAiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMjAgMjF2LTJhNCA0IDAgMCAwLTQtNEg4YTQgNCAwIDAgMC00IDR2MiI+PC9wYXRoPjxjaXJjbGUgY3g9IjEyIiBjeT0iNyIgcj0iNCI+PC9jaXJjbGU+PC9zdmc+'; this.onerror=null; this.style.padding='10px'; this.style.backgroundColor='#f0f0f0'; this.style.borderRadius='50%';">
+            </div>
+            <h3 class="user-name" id="userName">User</h3>
+            <p class="text-muted">Student</p>
+        </div>
+
+        <nav class="nav-menu">
+            <ul>
+                <li>
+                    <a href="#dashboard" class="active">
+                        <i data-feather="home"></i>
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#lessons">
+                        <i data-feather="book"></i>
+                        <span>My Lessons</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#practice">
+                        <i data-feather="activity"></i>
+                        <span>Practice</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#dictionary">
+                        <i data-feather="book-open"></i>
+                        <span>Dictionary</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#timetable">
+                        <i data-feather="calendar"></i>
+                        <span>My Schedule</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#resources">
+                        <i data-feather="folder"></i>
+                        <span>Resources</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#mentors">
+                        <i data-feather="users"></i>
+                        <span>Mentors</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#profile">
+                        <i data-feather="user"></i>
+                        <span>My Profile</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#" class="logout-btn">
+                        <i data-feather="log-out"></i>
+                        <span>Logout</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <header class="header">
+            <h1 class="page-title">Dashboard</h1>
+            <div class="user-actions">
+                <div id="currentDate" class="text-muted">Monday, December 1, 2025</div>
+                <button class="notification-btn" title="Notifications">
+                    <i data-feather="bell"></i>
+                    <span class="notification-badge">3</span>
+                </button>
+                <div class="user-profile">
+                    <div class="user-avatar">
+                        <img src="https://via.placeholder.com/150" alt="User">
+                    </div>
+                    <span class="user-name d-none d-md-inline">User Name</span>
+                </div>
+            </div>
+        </header>
+
+        <div id="mainContent">
+            <!-- Stats Cards -->
+            <div class="stats-grid" id="statsContainer">
+                <div class="stats-card">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                            <h3 class="mb-1">12</h3>
+                            <p class="text-muted mb-0">Total Lessons</p>
+                        </div>
+                        <div class="icon-box bg-primary-light">
+                            <i data-feather="book"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="stats-card">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                            <h3 class="mb-1">8</h3>
+                            <p class="text-muted mb-0">Completed</p>
+                        </div>
+                        <div class="icon-box bg-success-light">
+                            <i data-feather="check-circle"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="stats-card">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                            <h3 class="mb-1">4</h3>
+                            <p class="text-muted mb-0">In Progress</p>
+                        </div>
+                        <div class="icon-box bg-warning-light">
+                            <i data-feather="clock"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="stats-card">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                            <h3 class="mb-1">5</h3>
+                            <p class="text-muted mb-0">Day Streak</p>
+                        </div>
+                        <div class="icon-box bg-danger-light">
+                            <i data-feather="zap"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="dashboard-content">
+                <div class="dashboard-row">
+                    <!-- Recent Activities -->
+                    <div class="dashboard-col-8">
+                        <div class="dashboard-section">
+                            <div class="section-header">
+                                <h2 class="section-title">Recent Activity</h2>
+                                <a href="#" class="view-all">View All <i data-feather="arrow-right" width="14" height="14"></i></a>
+                            </div>
+                            <ul class="activity-list" id="recentActivities">
+                                <li class="activity-item">
+                                    <div class="activity-icon bg-primary">
+                                        <i data-feather="check-circle"></i>
+                                    </div>
+                                    <div class="activity-content">
+                                        <h4 class="activity-title">Completed Lesson: Basic Greetings</h4>
+                                        <p class="activity-desc">You've successfully completed the Basic Greetings lesson</p>
+                                        <span class="activity-time">2 hours ago</span>
+                                    </div>
+                                </li>
+                                <li class="activity-item">
+                                    <div class="activity-icon bg-success">
+                                        <i data-feather="award"></i>
+                                    </div>
+                                    <div class="activity-content">
+                                        <h4 class="activity-title">Achievement Unlocked</h4>
+                                        <p class="activity-desc">You've earned the 'Fast Learner' badge</p>
+                                        <span class="activity-time">1 day ago</span>
+                                    </div>
+                                </li>
+                                <li class="activity-item">
+                                    <div class="activity-icon bg-info">
+                                        <i data-feather="book-open"></i>
+                                    </div>
+                                    <div class="activity-content">
+                                        <h4 class="activity-title">New Lesson Available</h4>
+                                        <p class="activity-desc">A new lesson on Family Members is now available</p>
+                                        <span class="activity-time">2 days ago</span>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Upcoming Events -->
+                    <div class="dashboard-col-4">
+                        <div class="dashboard-section">
+                            <div class="section-header">
+                                <h2 class="section-title">Upcoming Events</h2>
+                                <a href="#" class="view-all">View All</a>
+                            </div>
+                            <div class="events-grid" id="upcomingEvents">
+                                <div class="event-card">
+                                    <div class="event-date">
+                                        <span class="event-day">15</span>
+                                        <span class="event-month">Dec</span>
+                                    </div>
+                                    <div class="event-details">
+                                        <h4>Live Q&A Session</h4>
+                                        <p class="event-time">
+                                            <i data-feather="clock" width="12" height="12"></i>
+                                            2:00 PM - 3:30 PM
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="event-card">
+                                    <div class="event-date">
+                                        <span class="event-day">20</span>
+                                        <span class="event-month">Dec</span>
+                                    </div>
+                                    <div class="event-details">
+                                        <h4>Monthly Progress Review</h4>
+                                        <p class="event-time">
+                                            <i data-feather="clock" width="12" height="12"></i>
+                                            10:00 AM - 11:00 AM
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Initialize Feather Icons -->
+    <script>
+        // Initialize Feather Icons
+        document.addEventListener('DOMContentLoaded', function() {
+            if (window.feather) {
+                feather.replace();
+            }
+            
+            // Set initial active section based on hash
+            const hash = window.location.hash || '#dashboard';
+            if (hash) {
+                const contentLoader = document.getElementById('mainContent');
+                if (contentLoader) {
+                    contentLoader.scrollIntoView({ behavior: 'smooth' });
+                }
+            }
+        });
+    </script>
+</body>
+</html>

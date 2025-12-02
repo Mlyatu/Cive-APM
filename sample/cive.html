@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adventist Possibility Ministry - Sign Language Learning</title>
+  <link rel="stylesheet" href="cive.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+  <!-- Right Navigation Panel -->
+  <div class="right-panel">
+    <div class="logo-box">
+      <img src="./Seventh-day Adventist Church - Wikipedia.jpeg" alt="Seventh-day Adventist Church Logo" class="logo-img">
+    </div>
+    
+    <nav class="main-nav">
+      <ul>
+        <li class="active" data-tab="dashboard"><i class="fas fa-home"></i> Dashboard</li>
+        <li data-tab="timetable"><i class="fas fa-calendar-alt"></i> Timetable</li>
+        <li data-tab="resources"><i class="fas fa-book"></i> Learning Resources</li>
+        <li data-tab="mentors"><i class="fas fa-chalkboard-teacher"></i> Our Mentors</li>
+        <li data-tab="profile"><i class="fas fa-user"></i> My Profile</li>
+      </ul>
+    </nav>
+    
+    <div class="user-menu">
+      <button class="btn-login">Login</button>
+      <button class="btn-register">Register</button>
+    </div>
+  </div>
+
+  <!-- Main Content Area -->
+  <div class="main-content">
+    <!-- URL Bar -->
+    <div class="url-bar">
+      <div class="marquee">
+        <span>Adventist Possibility Ministry - Sharing Hope - Building Faith - Transforming Lives</span>
+      </div>
+      <div class="user-controls">
+        <span class="welcome-msg">Welcome, Guest</span>
+      </div>
+    </div>
+
+    <!-- Dashboard Content -->
+    <div class="content-area" id="dashboard">
+      <h2>Welcome to Sign Language Learning Portal</h2>
+      <div class="dashboard-cards">
+        <div class="card">
+          <h3>Today's Schedule</h3>
+          <div class="schedule-item">
+            <span class="time">10:00 AM - 11:00 AM</span>
+            <span class="status">Upcoming</span>
+          </div>
+          <div class="schedule-item">
+            <span class="time">04:00 PM - 05:00 PM</span>
+            <span class="status">Upcoming</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Quick Actions</h3>
+          <button class="btn-primary">Join Session</button>
+          <button class="btn-secondary">View Resources</button>
+          <button class="btn-tertiary">Contact Mentor</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Timetable Content (initially hidden) -->
+    <div class="content-area hidden" id="timetable">
+      <h2>Weekly Schedule</h2>
+      <div class="timetable-container">
+        <!-- Will be populated by JavaScript -->
+      </div>
+    </div>
+
+    <!-- Resources Content (initially hidden) -->
+    <div class="content-area hidden" id="resources">
+      <h2>Learning Resources</h2>
+      <div class="resources-container">
+        <!-- Will be populated by JavaScript -->
+      </div>
+    </div>
+
+    <!-- Mentors Content (initially hidden) -->
+    <div class="content-area hidden" id="mentors">
+      <h2>Our Mentors</h2>
+      <div class="mentors-grid">
+        <!-- Will be populated by JavaScript -->
+      </div>
+    </div>
+
+    <!-- Profile Content (initially hidden) -->
+    <div class="content-area hidden" id="profile">
+      <h2>My Profile</h2>
+      <div class="profile-container">
+        <!-- Will be populated by JavaScript -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Login Modal -->
+  <div class="modal" id="loginModal">
+    <div class="modal-content">
+      <span class="close-modal">&times;</span>
+      <h2>Login to Your Account</h2>
+      <form id="loginForm">
+        <input type="email" placeholder="Email" required>
+        <input type="password" placeholder="Password" required>
+        <button type="submit" class="btn-primary">Login</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="cive.js"></script>
+</body>
+</html>
